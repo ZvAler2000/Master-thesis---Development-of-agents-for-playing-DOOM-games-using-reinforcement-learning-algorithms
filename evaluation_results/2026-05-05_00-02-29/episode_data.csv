@@ -1,0 +1,6 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO 13 percent completion rate,MAP01,1,timeout,0.0,324,0,0,100.0
+PPO 13 percent completion rate,MAP01,2,timeout,0.0,696,0,0,100.0
+PPO 13 percent completion rate,MAP01,3,timeout,0.0,591,0,0,100.0
+PPO 13 percent completion rate,MAP01,4,timeout,0.0,677,0,0,100.0
+PPO 13 percent completion rate,MAP01,5,timeout,0.0,299,0,0,100.0

@@ -1,0 +1,11 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO local convergence,MAP01,1,death,22.12,621,2,8,0.0
+PPO local convergence,MAP01,2,death,26.23,1263,2,9,-19.0
+PPO local convergence,MAP01,3,timeout,40.06,4000,4,8,13.0
+PPO local convergence,MAP01,4,timeout,35.96,4000,3,8,31.0
+PPO local convergence,MAP01,5,death,21.03,558,2,8,-3.0
+Working PPO Map01,MAP01,1,completed,132.41,184,2,6,100.0
+Working PPO Map01,MAP01,2,completed,130.97,167,2,7,100.0
+Working PPO Map01,MAP01,3,completed,132.28,161,2,7,100.0
+Working PPO Map01,MAP01,4,completed,130.66,177,2,7,100.0
+Working PPO Map01,MAP01,5,completed,127.36,163,1,6,91.0

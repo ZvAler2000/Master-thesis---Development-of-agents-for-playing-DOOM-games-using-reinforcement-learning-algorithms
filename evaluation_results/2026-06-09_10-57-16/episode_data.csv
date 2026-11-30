@@ -1,0 +1,16 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO (PPO_18 log),MAP03,1,death,18.93,1031,7,0,-7.0
+PPO (PPO_18 log),MAP03,2,death,-2.08,237,2,0,-11.0
+PPO (PPO_18 log),MAP03,3,death,-6.08,542,3,0,-2.0
+PPO (PPO_18 log),MAP03,4,death,-6.97,208,1,0,-14.0
+PPO (PPO_18 log),MAP03,5,death,1.53,577,2,0,-1.0
+Recurrent PPO (RecurrentPPO_7 log),MAP03,1,death,1.58,718,2,0,-14.0
+Recurrent PPO (RecurrentPPO_7 log),MAP03,2,death,-1.03,628,1,0,-8.0
+Recurrent PPO (RecurrentPPO_7 log),MAP03,3,death,12.32,880,3,0,-5.0
+Recurrent PPO (RecurrentPPO_7 log),MAP03,4,death,-2.12,301,1,0,-20.0
+Recurrent PPO (RecurrentPPO_7 log),MAP03,5,death,-10.62,686,1,0,-8.0
+A2C (A2C_1 log),MAP03,1,death,-5.95,164,1,0,-2.0
+A2C (A2C_1 log),MAP03,2,death,-3.38,115,1,0,-8.0
+A2C (A2C_1 log),MAP03,3,death,0.48,71,2,0,-17.0
+A2C (A2C_1 log),MAP03,4,death,-8.94,431,1,0,-8.0
+A2C (A2C_1 log),MAP03,5,death,-2.23,346,2,0,-5.0

@@ -1,0 +1,162 @@
+{
+  "PPO new rewards (PPO_7 log)": {
+    "MAP01": {
+      "reward": {
+        "mean": 28.996652128003564,
+        "std": 13.145776958043353,
+        "min": 10.422484559999747,
+        "max": 47.87934152000439
+      },
+      "steps": {
+        "mean": 2224.8,
+        "std": 1509.8911748864552,
+        "min": 421.0,
+        "max": 4000.0
+      },
+      "kills": {
+        "mean": 3.2,
+        "std": 1.469693845669907,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "items": {
+        "mean": 7.0,
+        "std": 1.8973665961010275,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "min_health": {
+        "mean": 6.4,
+        "std": 25.176179217665258,
+        "min": -13.0,
+        "max": 56.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 0.8,
+        "timeout": 0.2,
+        "n_episodes": 5
+      }
+    }
+  },
+  "RecurrentPPO local convergence (recurrentPPO_6 log)": {
+    "MAP01": {
+      "reward": {
+        "mean": 34.797165680000965,
+        "std": 9.583058937357643,
+        "min": 24.115820400000075,
+        "max": 49.779117920001745
+      },
+      "steps": {
+        "mean": 769.6,
+        "std": 256.59353070566686,
+        "min": 447.0,
+        "max": 1127.0
+      },
+      "kills": {
+        "mean": 3.2,
+        "std": 0.9797958971132712,
+        "min": 2.0,
+        "max": 5.0
+      },
+      "items": {
+        "mean": 7.4,
+        "std": 0.7999999999999999,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "min_health": {
+        "mean": -3.6,
+        "std": 3.2,
+        "min": -9.0,
+        "max": 0.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 1.0,
+        "timeout": 0.0,
+        "n_episodes": 5
+      }
+    }
+  },
+  "PPO 13 percent completion rate (PPO_4 log)": {
+    "MAP01": {
+      "reward": {
+        "mean": 5.951623455999925,
+        "std": 6.833722206475498,
+        "min": -2.0500791999999617,
+        "max": 17.439639519999552
+      },
+      "steps": {
+        "mean": 517.4,
+        "std": 171.98209209100813,
+        "min": 299.0,
+        "max": 696.0
+      },
+      "kills": {
+        "mean": 2.0,
+        "std": 0.6324555320336759,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "items": {
+        "mean": 2.8,
+        "std": 3.4292856398964493,
+        "min": 0.0,
+        "max": 7.0
+      },
+      "min_health": {
+        "mean": -6.4,
+        "std": 3.4985711369071804,
+        "min": -11.0,
+        "max": -1.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 1.0,
+        "timeout": 0.0,
+        "n_episodes": 5
+      }
+    }
+  },
+  "PPO no normalization (PPO_5 log)": {
+    "MAP01": {
+      "reward": {
+        "mean": 36.05581388800159,
+        "std": 3.7094887185506704,
+        "min": 32.20156544000077,
+        "max": 43.030887040005865
+      },
+      "steps": {
+        "mean": 1165.4,
+        "std": 1054.5726338190273,
+        "min": 474.0,
+        "max": 3267.0
+      },
+      "kills": {
+        "mean": 3.4,
+        "std": 0.4898979485566356,
+        "min": 3.0,
+        "max": 4.0
+      },
+      "items": {
+        "mean": 7.4,
+        "std": 0.48989794855663565,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "min_health": {
+        "mean": -8.2,
+        "std": 3.6,
+        "min": -13.0,
+        "max": -4.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 1.0,
+        "timeout": 0.0,
+        "n_episodes": 5
+      }
+    }
+  }
+}

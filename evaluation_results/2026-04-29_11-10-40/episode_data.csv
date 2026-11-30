@@ -1,0 +1,16 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO Phase 1,MAP07,1,death,-4.4,391,0,1,-20.0
+PPO Phase 1,MAP07,2,death,-7.24,235,0,0,-20.0
+PPO Phase 1,MAP07,3,death,-12.19,92,0,0,-12.0
+PPO Phase 1,MAP07,4,death,-7.69,191,0,0,-20.0
+PPO Phase 1,MAP07,5,death,-6.25,347,0,0,-28.0
+PPO Map01,MAP07,1,death,-7.15,150,0,0,-20.0
+PPO Map01,MAP07,2,death,-9.23,219,0,0,-20.0
+PPO Map01,MAP07,3,death,-9.17,66,0,0,-12.0
+PPO Map01,MAP07,4,death,-10.63,128,0,0,-20.0
+PPO Map01,MAP07,5,death,-10.68,269,0,0,-28.0
+Working PPO Map01,MAP07,1,death,-1.36,342,0,0,-20.0
+Working PPO Map01,MAP07,2,death,-5.44,550,0,0,-20.0
+Working PPO Map01,MAP07,3,death,-10.66,56,0,0,-12.0
+Working PPO Map01,MAP07,4,death,-8.14,129,0,0,-20.0
+Working PPO Map01,MAP07,5,death,-4.5,1120,0,0,-28.0

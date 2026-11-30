@@ -1,0 +1,16 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+RecurrentPPO local convergence,MAP01,1,death,49.78,958,5,8,0.0
+RecurrentPPO local convergence,MAP01,2,death,33.88,794,2,7,-1.0
+RecurrentPPO local convergence,MAP01,3,death,24.12,447,3,6,-5.0
+RecurrentPPO local convergence,MAP01,4,death,25.55,522,3,8,-3.0
+RecurrentPPO local convergence,MAP01,5,death,40.66,1127,3,8,-9.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,1,death,-2.05,324,1,0,-8.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,2,death,9.51,696,2,7,-4.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,3,death,17.44,591,3,7,-1.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,4,death,2.6,677,2,0,-11.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,5,death,2.26,299,2,0,-8.0
+PPO no normalization (PPO_5 log),MAP01,1,death,33.92,651,3,7,-4.0
+PPO no normalization (PPO_5 log),MAP01,2,death,35.92,714,3,7,-13.0
+PPO no normalization (PPO_5 log),MAP01,3,death,43.03,3267,4,8,-12.0
+PPO no normalization (PPO_5 log),MAP01,4,death,32.2,721,3,8,-6.0
+PPO no normalization (PPO_5 log),MAP01,5,death,35.2,474,4,7,-6.0

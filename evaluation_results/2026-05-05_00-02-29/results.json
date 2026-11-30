@@ -1,0 +1,42 @@
+{
+  "PPO 13 percent completion rate": {
+    "MAP01": {
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "steps": {
+        "mean": 517.4,
+        "std": 171.98209209100813,
+        "min": 299.0,
+        "max": 696.0
+      },
+      "kills": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "items": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "min_health": {
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 0.0,
+        "timeout": 1.0,
+        "n_episodes": 5
+      }
+    }
+  }
+}

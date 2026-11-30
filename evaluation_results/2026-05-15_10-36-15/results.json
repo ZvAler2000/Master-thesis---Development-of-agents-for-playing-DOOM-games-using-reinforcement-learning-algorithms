@@ -1,0 +1,43 @@
+{
+  "PPO 100pc completion rate (PPO_18 log)": {
+    "MAP02": {
+      "reward": {
+        "mean": -3.703130207999852,
+        "std": 4.5672985353281295,
+        "min": -6.917603999999891,
+        "max": 5.176423359999921
+      },
+      "steps": {
+        "mean": 1426.0,
+        "std": 1312.9813403091455,
+        "min": 419.0,
+        "max": 4000.0
+      },
+      "kills": {
+        "mean": 2.8,
+        "std": 0.7483314773547882,
+        "min": 2.0,
+        "max": 4.0
+      },
+      "items": {
+        "mean": 0.2,
+        "std": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "min_health": {
+        "mean": 10.0,
+        "std": 33.67491648096547,
+        "min": -11.0,
+        "max": 77.0
+      },
+      "outcomes": {
+        "completed": 0.0,
+        "death": 0.8,
+        "timeout": 0.2,
+        "n_episodes": 5
+      }
+    }
+  },
+  "RPPO Final (RecurrentPPO_7 log)": {}
+}

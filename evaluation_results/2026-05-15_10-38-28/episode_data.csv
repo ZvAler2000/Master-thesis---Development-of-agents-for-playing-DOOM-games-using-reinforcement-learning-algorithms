@@ -1,0 +1,11 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO 100pc completion rate (PPO_18 log),MAP02,1,death,-3.88,1181,3,0,-2.0
+PPO 100pc completion rate (PPO_18 log),MAP02,2,death,-6.31,613,2,0,-10.0
+PPO 100pc completion rate (PPO_18 log),MAP02,3,death,-6.92,917,2,0,-11.0
+PPO 100pc completion rate (PPO_18 log),MAP02,4,death,5.18,419,3,0,-4.0
+PPO 100pc completion rate (PPO_18 log),MAP02,5,timeout,-6.58,4000,4,1,77.0
+RPPO Final (RecurrentPPO_7 log),MAP02,1,death,-2.05,510,2,0,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP02,2,death,-1.91,605,2,3,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP02,3,death,-2.41,749,2,1,-3.0
+RPPO Final (RecurrentPPO_7 log),MAP02,4,death,-1.47,446,2,1,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP02,5,death,-2.45,577,2,0,-2.0

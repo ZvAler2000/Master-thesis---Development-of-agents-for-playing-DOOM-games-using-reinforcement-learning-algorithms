@@ -1,0 +1,301 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO 100pc completion rate (PPO_18 log),MAP01,1,completed,123.39,100,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,2,completed,123.76,116,2,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,3,completed,129.89,98,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,4,completed,128.88,103,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,5,completed,129.61,108,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,6,completed,116.72,107,1,0,67.0
+PPO 100pc completion rate (PPO_18 log),MAP01,7,completed,135.34,462,2,1,44.0
+PPO 100pc completion rate (PPO_18 log),MAP01,8,completed,118.77,108,1,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,9,completed,128.61,100,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,10,death,12.18,141,3,0,-8.0
+PPO 100pc completion rate (PPO_18 log),MAP01,11,completed,129.84,108,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,12,completed,117.21,384,1,1,56.0
+PPO 100pc completion rate (PPO_18 log),MAP01,13,completed,117.71,102,1,0,94.0
+PPO 100pc completion rate (PPO_18 log),MAP01,14,completed,128.84,99,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,15,completed,126.38,363,2,7,20.0
+PPO 100pc completion rate (PPO_18 log),MAP01,16,completed,123.75,109,2,0,79.0
+PPO 100pc completion rate (PPO_18 log),MAP01,17,completed,122.05,113,2,0,64.0
+PPO 100pc completion rate (PPO_18 log),MAP01,18,completed,122.31,110,2,0,82.0
+PPO 100pc completion rate (PPO_18 log),MAP01,19,completed,123.87,108,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,20,completed,117.86,115,1,0,70.0
+PPO 100pc completion rate (PPO_18 log),MAP01,21,completed,130.31,130,3,0,85.0
+PPO 100pc completion rate (PPO_18 log),MAP01,22,completed,124.37,109,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,23,completed,123.2,105,2,0,94.0
+PPO 100pc completion rate (PPO_18 log),MAP01,24,completed,130.87,116,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,25,death,2.7,296,2,3,-8.0
+PPO 100pc completion rate (PPO_18 log),MAP01,26,completed,124.11,107,2,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,27,completed,124.37,106,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,28,completed,123.38,96,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,29,completed,118.87,111,1,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,30,completed,129.87,109,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,31,completed,123.4,203,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,32,completed,129.57,115,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,33,completed,124.37,107,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,34,completed,124.38,104,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,35,completed,128.88,105,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,36,completed,124.37,110,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,37,completed,123.66,105,2,0,76.0
+PPO 100pc completion rate (PPO_18 log),MAP01,38,completed,124.36,115,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,39,completed,128.84,113,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,40,completed,129.88,98,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,41,completed,129.86,109,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,42,completed,118.88,106,1,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,43,completed,122.98,114,2,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,44,completed,129.5,126,3,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,45,completed,129.6,107,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,46,completed,130.5,117,3,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,47,completed,124.36,111,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,48,completed,128.6,105,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,49,completed,123.38,98,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,50,completed,124.1,104,2,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,51,completed,128.85,105,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,52,completed,123.11,107,2,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,53,completed,124.02,97,2,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,54,completed,128.89,98,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,55,completed,123.38,111,2,0,67.0
+PPO 100pc completion rate (PPO_18 log),MAP01,56,death,1.9,134,1,0,-8.0
+PPO 100pc completion rate (PPO_18 log),MAP01,57,completed,129.88,98,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,58,completed,127.68,119,3,0,67.0
+PPO 100pc completion rate (PPO_18 log),MAP01,59,completed,123.38,105,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,60,completed,128.88,104,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,61,completed,123.24,110,2,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,62,completed,124.35,109,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,63,completed,129.87,105,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,64,completed,124.27,107,2,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,65,completed,129.85,126,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,66,completed,128.47,109,3,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,67,completed,129.35,101,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,68,completed,129.77,108,3,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,69,completed,118.4,117,1,0,85.0
+PPO 100pc completion rate (PPO_18 log),MAP01,70,completed,123.24,195,2,0,52.0
+PPO 100pc completion rate (PPO_18 log),MAP01,71,completed,124.1,108,2,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,72,completed,129.23,115,3,0,79.0
+PPO 100pc completion rate (PPO_18 log),MAP01,73,completed,124.36,110,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,74,completed,123.01,103,2,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,75,completed,128.88,95,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,76,completed,129.76,102,3,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,77,completed,129.06,114,3,0,73.0
+PPO 100pc completion rate (PPO_18 log),MAP01,78,completed,128.87,106,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,79,completed,123.09,111,2,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,80,completed,128.86,116,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,81,completed,129.38,99,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,82,completed,123.28,108,2,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,83,completed,117.42,106,1,0,85.0
+PPO 100pc completion rate (PPO_18 log),MAP01,84,completed,128.83,108,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,85,completed,117.03,97,1,0,73.0
+PPO 100pc completion rate (PPO_18 log),MAP01,86,completed,124.28,116,2,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,87,completed,123.5,109,2,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,88,completed,123.02,103,2,0,88.0
+PPO 100pc completion rate (PPO_18 log),MAP01,89,completed,123.2,96,2,0,94.0
+PPO 100pc completion rate (PPO_18 log),MAP01,90,completed,125.31,109,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,91,completed,130.59,118,3,0,91.0
+PPO 100pc completion rate (PPO_18 log),MAP01,92,completed,128.86,109,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,93,death,15.51,629,3,0,-4.0
+PPO 100pc completion rate (PPO_18 log),MAP01,94,completed,128.88,102,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,95,completed,117.76,114,1,0,97.0
+PPO 100pc completion rate (PPO_18 log),MAP01,96,completed,128.8,110,3,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,97,completed,117.67,112,1,0,94.0
+PPO 100pc completion rate (PPO_18 log),MAP01,98,completed,124.37,104,2,0,100.0
+PPO 100pc completion rate (PPO_18 log),MAP01,99,completed,122.41,115,2,0,85.0
+PPO 100pc completion rate (PPO_18 log),MAP01,100,completed,128.87,106,3,0,100.0
+RPPO Final (RecurrentPPO_7 log),MAP01,1,death,42.93,1583,4,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,2,death,36.02,1138,3,3,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,3,death,42.41,753,3,7,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,4,death,47.47,1523,5,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,5,death,36.79,708,3,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,6,death,55.32,2826,6,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,7,death,-7.04,198,1,0,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,8,death,46.64,1075,5,7,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,9,death,35.12,663,3,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,10,death,36.25,762,3,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,11,death,23.17,609,2,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,12,death,38.38,935,4,5,-9.0
+RPPO Final (RecurrentPPO_7 log),MAP01,13,death,25.9,575,2,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,14,death,48.97,1742,5,9,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,15,death,51.19,1255,6,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,16,death,38.37,874,3,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,17,death,29.21,691,3,8,-9.0
+RPPO Final (RecurrentPPO_7 log),MAP01,18,death,43.7,1032,4,4,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,19,death,22.8,471,3,8,-9.0
+RPPO Final (RecurrentPPO_7 log),MAP01,20,death,27.1,905,3,8,-3.0
+RPPO Final (RecurrentPPO_7 log),MAP01,21,death,35.68,970,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,22,death,34.8,714,3,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,23,death,40.94,1086,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,24,death,30.86,745,3,7,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP01,25,death,50.72,1897,5,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,26,death,28.9,726,2,7,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,27,death,25.22,605,2,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,28,death,15.46,519,2,4,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP01,29,death,31.22,633,3,8,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,30,death,27.88,773,3,8,-9.0
+RPPO Final (RecurrentPPO_7 log),MAP01,31,death,43.01,1111,4,7,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,32,death,37.2,927,3,8,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,33,death,38.8,827,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,34,death,29.48,764,2,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,35,death,39.68,711,4,4,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,36,death,43.81,1639,5,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,37,death,52.24,1311,5,8,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,38,death,27.41,532,2,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,39,death,33.4,642,3,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,40,death,17.35,834,2,8,-6.0
+RPPO Final (RecurrentPPO_7 log),MAP01,41,death,25.93,512,3,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,42,death,37.5,790,3,7,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP01,43,death,32.31,1087,3,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,44,death,37.63,1439,4,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,45,death,25.29,689,2,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,46,death,55.2,1978,6,9,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,47,death,41.25,1147,4,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,48,death,28.1,589,2,4,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,49,death,33.09,1435,3,8,-12.0
+RPPO Final (RecurrentPPO_7 log),MAP01,50,death,38.14,1152,4,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,51,death,23.26,842,1,7,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,52,death,44.38,1069,5,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,53,death,51.77,1791,6,7,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,54,death,30.43,615,2,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,55,death,27.52,664,3,5,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,56,death,51.03,1054,6,8,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,57,death,23.1,599,3,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,58,death,25.06,903,2,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,59,death,38.9,711,4,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,60,death,41.88,1054,4,8,0.0
+RPPO Final (RecurrentPPO_7 log),MAP01,61,death,35.34,707,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,62,death,41.98,1525,4,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,63,death,42.17,1089,5,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,64,death,34.22,1336,4,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,65,death,22.52,589,2,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,66,death,28.44,944,2,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,67,death,24.25,704,2,8,-3.0
+RPPO Final (RecurrentPPO_7 log),MAP01,68,death,51.97,1536,6,7,-1.0
+RPPO Final (RecurrentPPO_7 log),MAP01,69,death,23.29,995,3,8,-6.0
+RPPO Final (RecurrentPPO_7 log),MAP01,70,death,32.32,980,2,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,71,death,31.69,635,2,6,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,72,death,28.65,561,3,0,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,73,death,43.44,800,4,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,74,death,35.55,807,4,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,75,death,46.79,790,5,6,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,76,death,31.0,542,2,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,77,death,28.53,513,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,78,death,32.04,592,2,7,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP01,79,death,37.99,695,3,7,-7.0
+RPPO Final (RecurrentPPO_7 log),MAP01,80,death,42.57,761,4,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,81,death,9.22,376,3,0,-14.0
+RPPO Final (RecurrentPPO_7 log),MAP01,82,death,24.78,762,2,7,-3.0
+RPPO Final (RecurrentPPO_7 log),MAP01,83,death,40.09,899,4,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,84,death,26.93,468,3,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,85,death,22.04,399,2,7,-4.0
+RPPO Final (RecurrentPPO_7 log),MAP01,86,death,14.32,604,1,0,-8.0
+RPPO Final (RecurrentPPO_7 log),MAP01,87,death,58.51,1661,7,6,-14.0
+RPPO Final (RecurrentPPO_7 log),MAP01,88,death,34.73,628,3,6,-14.0
+RPPO Final (RecurrentPPO_7 log),MAP01,89,death,41.63,862,4,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,90,death,42.88,1109,4,6,-11.0
+RPPO Final (RecurrentPPO_7 log),MAP01,91,death,31.64,781,3,6,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,92,death,41.35,921,5,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,93,death,31.37,622,3,7,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,94,death,44.53,1621,4,8,-6.0
+RPPO Final (RecurrentPPO_7 log),MAP01,95,death,36.3,541,4,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,96,death,52.1,1429,6,7,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,97,death,43.4,1528,4,7,-10.0
+RPPO Final (RecurrentPPO_7 log),MAP01,98,death,44.07,714,5,6,-5.0
+RPPO Final (RecurrentPPO_7 log),MAP01,99,death,-7.04,217,1,0,-2.0
+RPPO Final (RecurrentPPO_7 log),MAP01,100,death,48.27,843,5,6,-8.0
+A2C Final (A2C_1 log),MAP01,1,death,25.44,727,3,7,-1.0
+A2C Final (A2C_1 log),MAP01,2,death,40.57,1643,6,8,0.0
+A2C Final (A2C_1 log),MAP01,3,death,34.02,1388,3,6,-7.0
+A2C Final (A2C_1 log),MAP01,4,death,5.43,396,1,7,-7.0
+A2C Final (A2C_1 log),MAP01,5,death,22.57,516,4,7,-13.0
+A2C Final (A2C_1 log),MAP01,6,death,35.98,1167,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,7,death,12.47,387,2,6,-8.0
+A2C Final (A2C_1 log),MAP01,8,death,22.8,476,3,4,-1.0
+A2C Final (A2C_1 log),MAP01,9,death,37.27,2344,5,7,0.0
+A2C Final (A2C_1 log),MAP01,10,death,4.46,614,2,1,-7.0
+A2C Final (A2C_1 log),MAP01,11,death,24.69,542,3,5,0.0
+A2C Final (A2C_1 log),MAP01,12,death,0.74,276,1,6,-5.0
+A2C Final (A2C_1 log),MAP01,13,death,34.42,1261,4,9,-8.0
+A2C Final (A2C_1 log),MAP01,14,death,30.91,1099,4,6,-1.0
+A2C Final (A2C_1 log),MAP01,15,death,34.57,1040,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,16,death,30.11,677,4,5,0.0
+A2C Final (A2C_1 log),MAP01,17,death,28.27,514,4,4,-1.0
+A2C Final (A2C_1 log),MAP01,18,timeout,30.65,4000,4,5,12.0
+A2C Final (A2C_1 log),MAP01,19,death,39.38,1204,6,4,-4.0
+A2C Final (A2C_1 log),MAP01,20,death,13.66,353,2,6,-5.0
+A2C Final (A2C_1 log),MAP01,21,death,28.62,1043,4,7,-1.0
+A2C Final (A2C_1 log),MAP01,22,death,33.26,1262,4,5,0.0
+A2C Final (A2C_1 log),MAP01,23,death,-4.61,713,1,1,-9.0
+A2C Final (A2C_1 log),MAP01,24,death,20.61,559,3,6,-8.0
+A2C Final (A2C_1 log),MAP01,25,death,13.83,522,2,8,-6.0
+A2C Final (A2C_1 log),MAP01,26,death,17.36,1147,3,5,-5.0
+A2C Final (A2C_1 log),MAP01,27,death,36.01,1264,5,7,-5.0
+A2C Final (A2C_1 log),MAP01,28,death,41.73,3765,6,6,-4.0
+A2C Final (A2C_1 log),MAP01,29,death,18.86,420,2,4,-10.0
+A2C Final (A2C_1 log),MAP01,30,death,27.83,692,4,4,-4.0
+A2C Final (A2C_1 log),MAP01,31,death,22.08,576,2,7,-1.0
+A2C Final (A2C_1 log),MAP01,32,death,38.58,2098,5,8,-11.0
+A2C Final (A2C_1 log),MAP01,33,death,28.67,654,4,5,-8.0
+A2C Final (A2C_1 log),MAP01,34,death,31.66,1148,4,8,-3.0
+A2C Final (A2C_1 log),MAP01,35,death,42.67,1653,5,7,-10.0
+A2C Final (A2C_1 log),MAP01,36,death,42.27,726,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,37,death,18.95,487,3,8,-3.0
+A2C Final (A2C_1 log),MAP01,38,death,24.56,578,3,8,0.0
+A2C Final (A2C_1 log),MAP01,39,death,18.69,437,3,5,-12.0
+A2C Final (A2C_1 log),MAP01,40,death,27.47,609,4,5,-3.0
+A2C Final (A2C_1 log),MAP01,41,death,-3.11,466,1,1,-1.0
+A2C Final (A2C_1 log),MAP01,42,death,28.97,1087,4,7,-10.0
+A2C Final (A2C_1 log),MAP01,43,death,32.31,1153,4,7,-1.0
+A2C Final (A2C_1 log),MAP01,44,death,41.48,1587,4,8,-8.0
+A2C Final (A2C_1 log),MAP01,45,death,29.57,968,4,6,-5.0
+A2C Final (A2C_1 log),MAP01,46,death,30.54,576,4,6,-2.0
+A2C Final (A2C_1 log),MAP01,47,death,26.13,1296,4,7,-1.0
+A2C Final (A2C_1 log),MAP01,48,death,50.72,1967,5,8,-2.0
+A2C Final (A2C_1 log),MAP01,49,death,41.28,1104,5,8,-14.0
+A2C Final (A2C_1 log),MAP01,50,death,30.5,725,4,7,-7.0
+A2C Final (A2C_1 log),MAP01,51,death,60.35,3940,7,9,-12.0
+A2C Final (A2C_1 log),MAP01,52,death,38.77,1777,5,6,-5.0
+A2C Final (A2C_1 log),MAP01,53,death,25.6,937,3,7,-1.0
+A2C Final (A2C_1 log),MAP01,54,death,51.64,1181,5,7,-4.0
+A2C Final (A2C_1 log),MAP01,55,death,37.49,1299,4,8,-12.0
+A2C Final (A2C_1 log),MAP01,56,death,13.4,452,2,8,-6.0
+A2C Final (A2C_1 log),MAP01,57,death,8.99,247,2,4,-1.0
+A2C Final (A2C_1 log),MAP01,58,death,37.39,1097,4,6,-4.0
+A2C Final (A2C_1 log),MAP01,59,death,41.75,1807,4,5,-7.0
+A2C Final (A2C_1 log),MAP01,60,death,36.54,993,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,61,death,36.1,890,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,62,death,20.17,603,2,7,-7.0
+A2C Final (A2C_1 log),MAP01,63,death,28.33,839,4,4,-10.0
+A2C Final (A2C_1 log),MAP01,64,death,33.6,1040,4,8,-2.0
+A2C Final (A2C_1 log),MAP01,65,death,24.28,403,3,4,-1.0
+A2C Final (A2C_1 log),MAP01,66,death,27.88,421,4,5,-6.0
+A2C Final (A2C_1 log),MAP01,67,death,43.46,2048,4,8,-9.0
+A2C Final (A2C_1 log),MAP01,68,death,29.17,826,4,6,-2.0
+A2C Final (A2C_1 log),MAP01,69,death,10.07,725,2,8,0.0
+A2C Final (A2C_1 log),MAP01,70,death,2.85,336,1,3,-2.0
+A2C Final (A2C_1 log),MAP01,71,death,29.49,466,4,7,-10.0
+A2C Final (A2C_1 log),MAP01,72,death,21.55,445,3,6,-2.0
+A2C Final (A2C_1 log),MAP01,73,death,32.01,754,4,6,-5.0
+A2C Final (A2C_1 log),MAP01,74,death,37.85,2051,3,8,-2.0
+A2C Final (A2C_1 log),MAP01,75,death,35.48,783,5,7,-4.0
+A2C Final (A2C_1 log),MAP01,76,death,55.33,3705,6,8,-2.0
+A2C Final (A2C_1 log),MAP01,77,death,18.51,1668,3,8,-2.0
+A2C Final (A2C_1 log),MAP01,78,death,24.44,837,3,7,-4.0
+A2C Final (A2C_1 log),MAP01,79,death,-3.36,458,1,0,-10.0
+A2C Final (A2C_1 log),MAP01,80,death,5.68,333,2,7,-1.0
+A2C Final (A2C_1 log),MAP01,81,death,33.51,2057,4,8,-5.0
+A2C Final (A2C_1 log),MAP01,82,death,30.41,717,4,7,-7.0
+A2C Final (A2C_1 log),MAP01,83,death,35.29,1176,5,6,-2.0
+A2C Final (A2C_1 log),MAP01,84,death,17.53,440,2,4,-4.0
+A2C Final (A2C_1 log),MAP01,85,death,16.03,366,2,5,-6.0
+A2C Final (A2C_1 log),MAP01,86,death,34.38,1317,4,7,-6.0
+A2C Final (A2C_1 log),MAP01,87,death,23.47,596,3,5,0.0
+A2C Final (A2C_1 log),MAP01,88,death,30.34,658,4,6,-11.0
+A2C Final (A2C_1 log),MAP01,89,death,38.83,1063,3,8,0.0
+A2C Final (A2C_1 log),MAP01,90,death,34.21,1231,5,4,-4.0
+A2C Final (A2C_1 log),MAP01,91,death,16.95,843,3,0,-5.0
+A2C Final (A2C_1 log),MAP01,92,death,34.48,964,5,4,-13.0
+A2C Final (A2C_1 log),MAP01,93,death,29.24,538,4,4,-7.0
+A2C Final (A2C_1 log),MAP01,94,death,29.31,699,4,6,-2.0
+A2C Final (A2C_1 log),MAP01,95,death,30.85,665,4,7,-1.0
+A2C Final (A2C_1 log),MAP01,96,death,32.68,720,4,8,0.0
+A2C Final (A2C_1 log),MAP01,97,death,17.23,807,2,0,-8.0
+A2C Final (A2C_1 log),MAP01,98,death,42.51,1275,5,6,-14.0
+A2C Final (A2C_1 log),MAP01,99,death,8.37,544,1,0,-8.0
+A2C Final (A2C_1 log),MAP01,100,death,34.36,600,5,7,-1.0

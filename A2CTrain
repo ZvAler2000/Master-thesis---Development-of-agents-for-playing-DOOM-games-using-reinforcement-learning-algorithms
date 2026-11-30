@@ -1,0 +1,507 @@
+from argparse import ArgumentParser
+import cv2
+import gymnasium
+from gymnasium import Env
+from gymnasium.spaces import Discrete, Box
+import numpy as np
+from stable_baselines3 import PPO, A2C
+from stable_baselines3.common.env_util import make_vec_env
+from vizdoom import *
+import vizdoom as vzd
+from vizdoom import GameVariable
+import random
+import time
+import numpy as np
+import cv2
+from matplotlib import pyplot as plt
+import os
+from stable_baselines3.common.callbacks import BaseCallback
+from stable_baselines3.common import env_checker
+from vizdoom import gymnasium_wrapper
+from gymnasium.utils import EzPickle
+from stable_baselines3.common.vec_env import VecTransposeImage
+from stable_baselines3.common.vec_env import DummyVecEnv
+import vizdoom.gymnasium_wrapper 
+from vizdoom import scenarios_path
+from vizdoom.gymnasium_wrapper.base_gymnasium_env import VizdoomEnv
+from gymnasium.envs.registration import register
+from stable_baselines3.common.vec_env import VecFrameStack, VecNormalize, SubprocVecEnv, VecTransposeImage
+from stable_baselines3.common.monitor import Monitor
+from stable_baselines3.common.callbacks import CallbackList, EvalCallback
+from torch.utils.tensorboard import SummaryWriter
+import torch
+from stable_baselines3.common.utils import get_linear_fn
+
+FRAME_SKIP = 2
+CHECKPOINT_DIR = './train/Gymnasium/NoHardCode/A2C/Map1'
+LOG_DIR = './logs/Gymnasium/NoHardCode/A2C/Map1'
+IMAGE_SHAPE = (120, 160)
+TIMESTEPS = 10000000
+N_ENVS = 4
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
+
+config_path = os.path.join(BASE_PATH, "ViZDoom", "scenarios", "doom2Map1.cfg")
+register(
+    id="Doom2-Map1-v0",
+    entry_point="vizdoom.gymnasium_wrapper.gymnasium_env_defns:VizdoomScenarioEnv",
+    kwargs={
+        "scenario_config_file": config_path,
+        "frame_skip": FRAME_SKIP,
+    },
+    max_episode_steps=4000
+)
+
+def make_doom_env(rank, seed=0):
+    def _init():
+        map_name = "Map1"   # always Map01
+        map_id = "Doom2-Map1-v0"
+        env = gymnasium.make(map_id)
+        env = wrap_env(env)
+        env.reset(seed=seed + rank)
+        return env
+    return _init
+
+def wrap_env(env):
+        env = ObservationWrapper(env)
+        env = DoomRewardWrapper(env)
+        env = Monitor(env)
+        return env 
+
+# class DoomRewardWrapper(gymnasium.Wrapper):
+
+#     def __init__(self, env):
+#         super().__init__(env)
+
+#         self.prev_ammo = 0
+#         self.prev_health = None
+#         self.prev_kills = 0
+#         self.prev_items = 0
+#         self.prev_weapon = None
+#         self.prev_x = None
+#         self.prev_y = None
+#         self.stuck_steps = 0
+#         self.current_total_step = 0
+
+#         self.visited_grids = set()
+#         self.grid_size = 128
+
+#         self.initial_exploration_reward = 1.0
+#         self.final_exploration_reward = 0.5
+#         self.total_training_steps = (TIMESTEPS // N_ENVS) * 2
+
+#     def reset(self, **kwargs):
+#         obs, info = self.env.reset(**kwargs)
+#         game = self.env.unwrapped.game
+
+#         self.prev_ammo = game.get_game_variable(GameVariable.SELECTED_WEAPON_AMMO)
+#         self.prev_items = game.get_game_variable(GameVariable.ITEMCOUNT)
+#         self.prev_weapon = game.get_game_variable(GameVariable.SELECTED_WEAPON)
+#         self.prev_health = game.get_game_variable(GameVariable.HEALTH)
+#         self.prev_kills = game.get_game_variable(GameVariable.KILLCOUNT)
+#         self.prev_x = game.get_game_variable(GameVariable.POSITION_X)
+#         self.prev_y = game.get_game_variable(GameVariable.POSITION_Y)
+#         self.stuck_steps = 0
+#         self.visited_grids.clear()
+
+#         return obs, info
+
+#     def step(self, action):
+#         obs, reward, terminated, truncated, info = self.env.step(action)
+#         self.current_total_step += 1
+
+#         game = self.env.unwrapped.game
+#         x = game.get_game_variable(GameVariable.POSITION_X)
+#         y = game.get_game_variable(GameVariable.POSITION_Y)
+#         health = game.get_game_variable(GameVariable.HEALTH)
+#         ammo = game.get_game_variable(GameVariable.SELECTED_WEAPON_AMMO)
+#         kills = game.get_game_variable(GameVariable.KILLCOUNT)
+#         is_dead = game.get_game_variable(GameVariable.DEAD)
+#         current_weapon = game.get_game_variable(GameVariable.SELECTED_WEAPON)
+#         items = game.get_game_variable(GameVariable.ITEMCOUNT)
+
+#         shaped_reward = 0.0
+
+#         # Terminalne nagrade - motivacija za zavrsetak levela
+#         if terminated:
+#             if health > 0 and not is_dead:
+#                 shaped_reward += 150.0   
+#             else:
+#                 shaped_reward -= 10.0    
+#         elif truncated:
+#             shaped_reward -= 10.0         
+
+#         # Nagrade za borbu, potrebne da agent moze ziv doci do cilja
+#         kill_delta = kills - self.prev_kills
+#         if kill_delta > 0:
+#             shaped_reward += 5 * kill_delta   # Was 5.0 * kill_delta, try 2.5
+
+#         if self.prev_health is not None:
+#             health_delta = health - self.prev_health
+#             if health_delta < 0:
+#                 shaped_reward += 0.05 * health_delta   # -0.05 per hp lost, was -0.02
+#             # Reward picking up health items
+#             elif health_delta > 0:
+#                 shaped_reward += 0.02 * health_delta
+
+#         # Nagrade za prezervaciju municije
+#         if self.prev_weapon is not None and current_weapon == self.prev_weapon:
+#             if ammo > self.prev_ammo:
+#                 shaped_reward += 0.5    
+
+#         # Nagrada za skupljanje itema potrebnih za prelazak levela
+#         if items > self.prev_items:
+#             shaped_reward += 0.5        
+
+#         # Nagrada za istrazivanje, agent mora istraziti kako zavrsiti level
+#         fraction = min(self.current_total_step / self.total_training_steps, 1.0)
+#         current_exploration_val = self.initial_exploration_reward + (
+#             (self.final_exploration_reward - self.initial_exploration_reward) * fraction
+#         )
+#         grid_x = int(x // self.grid_size)
+#         grid_y = int(y // self.grid_size)
+#         if (grid_x, grid_y) not in self.visited_grids:
+#             shaped_reward += current_exploration_val
+#             self.visited_grids.add((grid_x, grid_y))
+#         elif (grid_x, grid_y) in self.visited_grids:
+#             shaped_reward -= 0.005  # Small penalty for revisiting
+
+#         # Nagrada za kretanje, da agent ne stoji na mjestu
+#         velocity_sq = (x - self.prev_x)**2 + (y - self.prev_y)**2
+
+#         if velocity_sq > 25.0: # 5^2 = 25, reward for moving more than 5 units in one step, removed sqrt for time saving
+#             dist_moved = np.sqrt(velocity_sq)
+#             shaped_reward += 0.002 * min(dist_moved / 100, 1.0)
+
+#         if velocity_sq < 1.0:
+#             self.stuck_steps += 1
+#             # Capped at 10 not 20 — max penalty -0.01/step, -40 over episode
+#             shaped_reward -= 0.005 * min(self.stuck_steps, 20)
+#         else:
+#             self.stuck_steps = 0
+
+#         # Mala kazna za svaki korak, motivacija da agent sto prije zavrsi misiju
+#         shaped_reward -= 0.003 # try 0.01
+
+#         # Update state
+#         self.prev_ammo = ammo
+#         self.prev_health = health
+#         self.prev_kills = kills
+#         self.prev_weapon = current_weapon
+#         self.prev_items = items
+#         self.prev_x = x
+#         self.prev_y = y
+
+#         # Callback funkcija da mogu vidjeti kada agent zavrsava misiju
+#         if terminated or truncated:
+#             info["level_completed"] = bool(
+#                 terminated and health > 0 and not is_dead
+#             )
+
+#         return obs, shaped_reward, terminated, truncated, info
+    
+
+class DoomRewardWrapper(gymnasium.Wrapper):
+
+    def __init__(self, env):
+        super().__init__(env)
+
+        self.prev_ammo = 0
+        self.prev_health = None
+        self.prev_kills = 0
+        self.prev_items = 0
+        self.prev_weapon = None
+        self.prev_x = None
+        self.prev_y = None
+        self.stuck_steps = 0
+        self.current_total_step = 0
+
+        self.visited_grids = set()
+        self.grid_size = 128
+
+        self.initial_exploration_reward = 1
+        self.final_exploration_reward = 0.5
+        self.total_training_steps = (TIMESTEPS // N_ENVS) * 2
+
+        self.prev_grid = None
+        self.max_dist_from_start = 0.0
+        self.start_x = None
+        self.start_y = None
+
+    def reset(self, **kwargs):
+        obs, info = self.env.reset(**kwargs)
+        game = self.env.unwrapped.game
+
+        self.prev_ammo = game.get_game_variable(GameVariable.SELECTED_WEAPON_AMMO)
+        self.prev_items = game.get_game_variable(GameVariable.ITEMCOUNT)
+        self.prev_weapon = game.get_game_variable(GameVariable.SELECTED_WEAPON)
+        self.prev_health = game.get_game_variable(GameVariable.HEALTH)
+        self.prev_kills = game.get_game_variable(GameVariable.KILLCOUNT)
+        self.prev_x = game.get_game_variable(GameVariable.POSITION_X)
+        self.prev_y = game.get_game_variable(GameVariable.POSITION_Y)
+        self.stuck_steps = 0
+        self.visited_grids.clear()
+        self.prev_grid = None
+        self.max_dist_from_start = 0.0
+        self.start_x = self.prev_x
+        self.start_y = self.prev_y
+        
+        return obs, info
+
+    def step(self, action):
+        obs, reward, terminated, truncated, info = self.env.step(action)
+        self.current_total_step += 1
+
+        game = self.env.unwrapped.game
+        x = game.get_game_variable(GameVariable.POSITION_X)
+        y = game.get_game_variable(GameVariable.POSITION_Y)
+        health = game.get_game_variable(GameVariable.HEALTH)
+        ammo = game.get_game_variable(GameVariable.SELECTED_WEAPON_AMMO)
+        kills = game.get_game_variable(GameVariable.KILLCOUNT)
+        is_dead = game.get_game_variable(GameVariable.DEAD)
+        current_weapon = game.get_game_variable(GameVariable.SELECTED_WEAPON)
+        items = game.get_game_variable(GameVariable.ITEMCOUNT)
+
+        shaped_reward = 0.0
+
+        # Terminalne nagrade - motivacija za zavrsetak levela
+        if terminated:
+            if health > 0 and not is_dead:
+                shaped_reward += 150.0   
+            else:
+                shaped_reward -= 10.0    
+        elif truncated:
+            shaped_reward -= 10.0         
+
+        # Nagrade za borbu, potrebne da agent moze ziv doci do cilja
+        kill_delta = kills - self.prev_kills
+        if kill_delta > 0:
+            shaped_reward += 5 * kill_delta   # Was 5.0 * kill_delta, try 2.5
+
+        if self.prev_health is not None:
+            health_delta = health - self.prev_health
+            if health_delta < 0:
+                shaped_reward += 0.05 * health_delta   # -0.05 per hp lost, was -0.02
+            # Reward picking up health items
+            elif health_delta > 0:
+                shaped_reward += 0.02 * health_delta
+
+        # Nagrade za prezervaciju municije
+        if self.prev_weapon is not None and current_weapon == self.prev_weapon:
+            if ammo > self.prev_ammo:
+                shaped_reward += 0.5    
+
+        # Nagrada za skupljanje itema potrebnih za prelazak levela
+        if items > self.prev_items:
+            shaped_reward += 1        
+
+        # Nagrada za istrazivanje, agent mora istraziti kako zavrsiti level
+        fraction = min(self.current_total_step / self.total_training_steps, 1.0)
+        current_exploration_val = self.initial_exploration_reward + (
+            (self.final_exploration_reward - self.initial_exploration_reward) * fraction
+        )
+        grid_x = int(x // self.grid_size)
+        grid_y = int(y // self.grid_size)
+        if (grid_x, grid_y) not in self.visited_grids:
+            shaped_reward += current_exploration_val
+            self.visited_grids.add((grid_x, grid_y))
+        elif (grid_x, grid_y) == self.prev_grid:
+            shaped_reward -= 0.005  # Small penalty for revisiting
+        self.prev_grid = (grid_x, grid_y)
+
+        # Nagrada za kretanje, da agent ne stoji na mjestu
+        velocity_sq = (x - self.prev_x)**2 + (y - self.prev_y)**2
+
+        if velocity_sq > 25.0: # 5^2 = 25, reward for moving more than 5 units in one step, removed sqrt for time saving
+            dist_moved = np.sqrt(velocity_sq)
+            shaped_reward += 0.002 * min(dist_moved / 100, 1.0)
+
+        if velocity_sq < 1.0:
+            self.stuck_steps += 1
+            # Capped at 10 not 20 — max penalty -0.01/step, -40 over episode
+            shaped_reward -= 0.005 * min(self.stuck_steps, 20)
+        else:
+            self.stuck_steps = 0
+
+        dist_from_start = np.sqrt((x - self.start_x)**2 + (y - self.start_y)**2)
+        if dist_from_start > self.max_dist_from_start:
+            shaped_reward += 0.005 * (dist_from_start - self.max_dist_from_start) / 100
+            self.max_dist_from_start = dist_from_start       
+
+        # Mala kazna za svaki korak, motivacija da agent sto prije zavrsi misiju
+        shaped_reward -= 0.002 # try 0.01
+
+        # Update state
+        self.prev_ammo = ammo
+        self.prev_health = health
+        self.prev_kills = kills
+        self.prev_weapon = current_weapon
+        self.prev_items = items
+        self.prev_x = x
+        self.prev_y = y
+
+        # Callback funkcija da mogu vidjeti kada agent zavrsava misiju
+        if terminated or truncated:
+            info["level_completed"] = bool(
+                terminated and health > 0 and not is_dead
+            )
+
+        return obs, shaped_reward, terminated, truncated, info
+
+
+class ObservationWrapper(gymnasium.ObservationWrapper):
+    def __init__(self, env, shape=(84, 84)):
+        super().__init__(env)
+        self.image_shape_reverse = (shape[1], shape[0])
+        self.observation_space = gymnasium.spaces.Box(
+            0, 255, shape=(shape[0], shape[1], 1), dtype=np.uint8
+        )
+
+    def observation(self, observation):
+        # No cvtColor needed — VizDoom already outputs grayscale
+        gray = cv2.resize(observation["screen"], self.image_shape_reverse)
+        if gray.ndim == 2:
+            gray = gray[:, :, np.newaxis]
+        return gray
+    
+class TrainingAndLoggingCallback(BaseCallback):
+
+    def __init__(self, check_freq, save_path, verbose = 1):
+        super(TrainingAndLoggingCallback, self).__init__(verbose)
+        self.check_freq = check_freq
+        self.save_path = save_path
+
+    def _init_callback(self):
+        if self.save_path is not None:
+            os.makedirs(self.save_path, exist_ok=True)
+
+    def _on_step(self):
+        if self.n_calls % self.check_freq == 0:
+            model_path = os.path.join(self.save_path, 'best_model_{}'.format(self.n_calls))
+            self.model.save(model_path)
+
+            self.training_env.save(
+                os.path.join(self.save_path, f'vecnorm_{self.n_calls}.pkl')
+            )
+
+        return True
+    
+class BestModelCallback(BaseCallback):
+    def __init__(self, check_freq, save_path, verbose=1):
+        super().__init__(verbose)
+        self.check_freq = check_freq
+        self.save_path = save_path
+        self.best_mean_reward = -np.inf
+
+    def _init_callback(self):
+        if self.save_path is not None:
+            os.makedirs(self.save_path, exist_ok=True)
+
+    def _on_step(self):
+        if self.n_calls % self.check_freq == 0:
+            # Get training reward
+            if len(self.model.ep_info_buffer) > 0:
+                mean_reward = np.mean([ep["r"] for ep in self.model.ep_info_buffer])
+
+                # if self.verbose > 0:
+                #     print(f"Step: {self.n_calls}, Mean reward: {mean_reward:.2f}, Best: {self.best_mean_reward:.2f}")
+
+                # Save best model
+                if mean_reward > self.best_mean_reward:
+                    self.best_mean_reward = mean_reward
+                    save_file = os.path.join(self.save_path, "best_model")
+                    self.model.save(save_file)
+
+                    # if self.verbose > 0:
+                    #     print(f"New best model saved at step {self.n_calls}!")
+                        
+        return True
+
+class CompletionCallback(BaseCallback):
+    def __init__(self, verbose=0):
+        super().__init__(verbose)
+        self.episode_completions = []
+        self.episode_lengths = []
+        self.window = 100
+
+    def _on_step(self):
+        infos = self.locals.get("infos", [])
+        dones = self.locals.get("dones", [])
+
+        for i, (info, done) in enumerate(zip(infos, dones)):
+            if done:  # episode just finished
+                completed = info.get("level_completed", False)
+                self.episode_completions.append(float(completed))
+
+                ep_info = info.get("episode", {})
+                if ep_info:
+                    self.episode_lengths.append(ep_info.get("l", 0))
+
+                self.logger.record(
+                    "doom/level_completed", float(completed)
+                )
+
+                if len(self.episode_completions) >= self.window:
+                    rate = sum(
+                        self.episode_completions[-self.window:]
+                    ) / self.window
+                    self.logger.record(
+                        "doom/completion_rate_100ep", rate
+                    )
+
+                if self.verbose > 0 and completed:
+                    print(f"Level completed at step {self.num_timesteps}!")
+
+        return True
+
+if __name__ == "__main__":
+
+
+    callback = CallbackList([
+        TrainingAndLoggingCallback(check_freq=50000, save_path=CHECKPOINT_DIR),
+        BestModelCallback(check_freq=20000, save_path=CHECKPOINT_DIR),
+        CompletionCallback()
+    ])
+
+    
+    # Create the list of factory functions
+    env_fns = [make_doom_env(i) for i in range(N_ENVS)]
+    
+    # Initialize the parallel environment
+    envs = SubprocVecEnv(env_fns)
+    
+    # Standard wrappers to prepare image data for A2C
+    envs = VecTransposeImage(envs)
+    envs = VecFrameStack(envs, n_stack=4)
+    envs = VecNormalize(envs, norm_obs=False, norm_reward=True, clip_reward=50)
+
+
+    model = A2C(
+        "CnnPolicy",
+        envs,
+        n_steps=1024, 
+        learning_rate= 2.5e-4,
+        gamma=0.995, 
+        gae_lambda=0.95, 
+        ent_coef=0.025, 
+        vf_coef= 0.6,
+        max_grad_norm=0.5,
+        verbose=1,
+        seed=42,
+        tensorboard_log=LOG_DIR,
+        device="cuda",
+        policy_kwargs = dict(
+            net_arch=dict(pi=[256, 256], vf=[512, 512]),
+            normalize_images=True,
+            optimizer_class=torch.optim.Adam,
+            optimizer_kwargs=dict(eps=1e-5)
+        )
+    )
+
+    model.learn(total_timesteps=TIMESTEPS, callback=callback, progress_bar=True) 
+    model.save("realTest/doom2map1/final_model_a2c_map1_final")
+    envs.save("realTest/doom2map1/vecnorm_final_a2c_map1_reduced_final.pkl")
+
+
+
+
+

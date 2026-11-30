@@ -1,0 +1,5 @@
+Istreniraj ppo i a2c na 7.5m koraka na mapi 1.
+spremi najbolje modele i okruzenja.
+isprobaj ih na mapi 7.
+ponovo ih istreniraj ali na mapi 7 na 5-7.5m koraka.
+usporedi rezultate

@@ -1,0 +1,6 @@
+agent,map,episode,outcome,reward,steps,kills,items,min_health
+PPO 13 percent completion rate (PPO_4 log),MAP01,1,death,-2.05,324,1,0,-8.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,2,death,9.51,696,2,7,-4.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,3,death,17.44,591,3,7,-1.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,4,death,2.6,677,2,0,-11.0
+PPO 13 percent completion rate (PPO_4 log),MAP01,5,death,2.26,299,2,0,-8.0
